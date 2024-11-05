@@ -2,9 +2,9 @@ Getting Started:
 
 Prerequisites
 Before starting, ensure you have the following tools installed:
-*	Java (JDK 11 or higher)
+*	Java (JDK 8 or higher)
 *	MySQL Database and MySQL Workbench
-*	IDE: IntelliJ IDEA or Eclipse (any IDE with Maven support)
+*	IDE: IntelliJ IDEA or Eclipse or Sts (any IDE with Maven support)
 *	Maven: For managing project dependencies
 
 
