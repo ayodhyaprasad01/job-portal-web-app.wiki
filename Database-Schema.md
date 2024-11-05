@@ -5,8 +5,8 @@ Refer to the Database Schema page for an ER diagram and detailed explanations of
 
 About: 00-create-user.sql
 1. Create a new MySQL user for our application
-user id: jobportal
-password: jobportal
+*user id: jobportal
+*password: jobportal
 
 
 
