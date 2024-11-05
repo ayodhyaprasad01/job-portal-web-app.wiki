@@ -1,0 +1,2 @@
+Overview
+The Job Portal Web App is a full-stack Java application using Spring Boot for backend logic, Thymeleaf for frontend templates, and MySQL as the database. This application serves as a bridge between recruiters and job seekers, providing an interactive job search platform.
