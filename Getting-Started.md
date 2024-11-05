@@ -10,7 +10,7 @@ Before starting, ensure you have the following tools installed:
 
 Installation
 1       Clone the Repository
-*             Copy code
+*       Copy bellow code
 * git clone https://github.com/yourusername/job-portal-web-app.git
 2	Database Setup
 *	Create a new MySQL database for the application.
