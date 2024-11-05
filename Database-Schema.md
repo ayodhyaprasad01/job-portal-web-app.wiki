@@ -1,6 +1,7 @@
 Database Schema
-The database schema includes entities like Users, JobPostActivity, JobSeekerProfile, and RecruiterProfile.
-Relationships between tables are set up to manage data efficiently for both recruiters and candidates.
+
+* The database schema includes entities like Users, JobPostActivity, JobSeekerProfile, and RecruiterProfile.
+* Relationships between tables are set up to manage data efficiently for both recruiters and candidates.
 Refer to the Database Schema page for an ER diagram and detailed explanations of each table.
 
 About: 00-create-user.sql
