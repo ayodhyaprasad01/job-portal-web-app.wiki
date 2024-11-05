@@ -17,9 +17,9 @@ Installation
 *	Import the SQL scripts (00-create-user.sql and 01-jobportal.sql) found in the 00-starter-sql-scripts folder.
 3	Configure Application Properties
 * Open application.properties and update the database configurations (username, password, etc.).
-4.      Build and Run the Application
+4.    Build and Run the Application
 
- == Copy code ==
+  Copy code 
 * mvn clean install
 * mvn spring-boot:run
 
