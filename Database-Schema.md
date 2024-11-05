@@ -8,7 +8,7 @@ About: 00-create-user.sql
 * user id: jobportal
 * password: jobportal
 
-
+About: 01-create-user.sql
 
 
 ![image](https://github.com/user-attachments/assets/a50fc48b-348f-41a9-a9d6-e063e82a6d54)
