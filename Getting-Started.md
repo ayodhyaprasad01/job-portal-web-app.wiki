@@ -18,14 +18,11 @@ Installation
 3	Configure Application Properties
 * Open application.properties and update the database configurations (username, password, etc.).
 4.      Build and Run the Application
-* 
+
  == Copy code ==
-* 
-mvn clean install
-* 
-mvn spring-boot:run
- * 
+* mvn clean install
+* mvn spring-boot:run
+
 5.	Access the Application
-* 
-The application will be available at http://localhost:8080.
+* The application will be available at http://localhost:8080.
 
